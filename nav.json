@@ -1,44 +1,44 @@
 {
-  "updated": "2026-12-18T13:39+07:00",
+  "updated": "2026-12-19T01:52+07:00",
   "funds": {
     "EU-US500RMF": {
       "fn_id": "F00000PHSE",
       "name_th": "กองทุนเปิดอีสท์สปริง US500 เพื่อการเลี้ยงชีพ",
       "name_en": "",
-      "nav": 37.3056,
-      "date": "2026-12-15",
+      "nav": 38.935,
+      "date": "2026-12-17",
       "source": "finnomena"
     },
     "UGQGRMF": {
       "fn_id": "F000011OQW",
       "name_th": "กองทุนเปิด ยูไนเต็ด โกลบอล ควอลิตี้ โกรท ฟันด์ เพื่อการเลี้ยงชีพ",
       "name_en": "",
-      "nav": 12.5321,
-      "date": "2026-12-15",
+      "nav": 12.8428,
+      "date": "2026-12-17",
       "source": "finnomena"
     },
     "UOBGRMF-H": {
       "fn_id": "F00000NIVL",
       "name_th": "กองทุนเปิด ยูโอบี โกลด์ เพื่อการเลี้ยงชีพ - H",
       "name_en": "",
-      "nav": 15.7831,
-      "date": "2026-12-17",
+      "nav": 15.6904,
+      "date": "2026-12-18",
       "source": "finnomena"
     },
     "TSP3": {
       "fn_id": "F000017NSP",
       "name_th": "กองทุนเปิด ttb smart port 3 balancer",
       "name_en": "",
-      "nav": 11.7632,
-      "date": "2026-12-15",
+      "nav": 11.9664,
+      "date": "2026-12-17",
       "source": "finnomena"
     },
     "TSP5": {
       "fn_id": "F000017NSR",
       "name_th": "กองทุนเปิด ttb smart port 5 go-getter",
       "name_en": "",
-      "nav": 11.596,
-      "date": "2026-12-15",
+      "nav": 11.7507,
+      "date": "2026-12-17",
       "source": "finnomena"
     }
   }
