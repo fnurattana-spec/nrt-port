@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-25T14:42+07:00",
+  "updated": "2026-12-26T02:49+07:00",
   "funds": {
     "EU-US500RMF": {
       "fn_id": "F00000PHSE",
       "name_th": "กองทุนเปิดอีสท์สปริง US500 เพื่อการเลี้ยงชีพ",
       "name_en": "",
-      "nav": 39.8351,
-      "date": "2026-12-23",
+      "nav": 40.1187,
+      "date": "2026-12-24",
       "source": "finnomena"
     },
     "UGQGRMF": {
@@ -37,8 +37,8 @@
       "fn_id": "F000017NSR",
       "name_th": "กองทุนเปิด ttb smart port 5 go-getter",
       "name_en": "",
-      "nav": 11.9984,
-      "date": "2026-12-23",
+      "nav": 11.9852,
+      "date": "2026-12-24",
       "source": "finnomena"
     }
   }
